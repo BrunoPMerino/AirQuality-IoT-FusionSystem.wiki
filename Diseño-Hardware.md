@@ -10,7 +10,7 @@ El diseño se realizó sobre protoboard, priorizando simplicidad, organización 
 
 ## Esquemático / Diagrama
 
-![Esquemático del Prototipo](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem)/main/Images/Esquematico-prototipo.BMP)
+![Esquemático del Prototipo](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem/main/Images/Esquematico-prototipo.BMP)
 
 El cableado es el siguiente:
 
