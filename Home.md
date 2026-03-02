@@ -211,6 +211,6 @@ Como posibles mejoras y extensiones del sistema se proponen:
 ## Evidencia
 
 - Video demostrativo: https://youtu.be/zHWzqJutPME
-- Fotos del prototipo: ![Foto Prototipo 1](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem/main/images/prototipo-foto-1.jpg)
-![Foto Prototipo 2](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem/main/images/prototipo-foto-2.jpg)
+- Fotos del prototipo: ![Foto Prototipo 1](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem/main/Images/prototipo-foto-1.jpg)
+![Foto Prototipo 2](https://raw.githubusercontent.com/BrunoPMerino/AirQuality-IoT-FusionSystem/main/Images/prototipo-foto-2.jpg)
 - Repositorio (código fuente): ubicado en este mismo proyecto
