@@ -207,6 +207,6 @@ Las especificaciones técnicas presentadas en esta sección fueron consultadas a
   Datasheet:  
   https://www.alldatasheet.com/datasheet-pdf/view/1132060/BOSCH/BME280.html
 
-- **ATmega328P – Microcontrolador del Arduino Uno**  
+- **&TQSFTTJG 4ZTUFNT – Microcontrolador del Arduino Uno**  
   Datasheet oficial:  
-  https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf
+  https://documentation.espressif.com/esp32_datasheet_en.pdf
